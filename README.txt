@@ -8,5 +8,4 @@ Match Statistics Agent
 3. Открыть консоль: python chat.py --account-id ACCOUNT_ID.
 
 Для проверки ответов: python eval.py ACCOUNT_ID --runs 5.
-Для Telegram задать TELEGRAM_BOT_TOKEN в окружении и запустить python telegram_bot.py.
 Параметр OLLAMA_MODEL позволяет выбрать другую локальную модель.
